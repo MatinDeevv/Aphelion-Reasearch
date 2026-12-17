@@ -1,17 +1,27 @@
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-68034KB-4A90E2?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-</p>
-
-<h1 align="center">
-  Aphelion Research — XAU/USD Trading Platform
-</h1>
-
-<p align="center">
-  Flagship XAU/USD trading platform with risk/backtest/HYDRA/TUI — real code, no CI, incomplete phases.
+  <a href="https://github.com/MatinDeevv/Aphelion-Reasearch">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Aphelion Research — XAU/USD Trading Platform&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
+  </a>
 </p>
 
 <p align="center">
-![xauusd](https://img.shields.io/badge/xauusd-2E86AB?style=flat-square) ![trading-platform](https://img.shields.io/badge/trading-platform-2E86AB?style=flat-square) ![hydra](https://img.shields.io/badge/hydra-2E86AB?style=flat-square) ![tui](https://img.shields.io/badge/tui-2E86AB?style=flat-square) ![backtest](https://img.shields.io/badge/backtest-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square) ![jupyter](https://img.shields.io/badge/jupyter-2E86AB?style=flat-square) ![research](https://img.shields.io/badge/research-2E86AB?style=flat-square)
+  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![68034 KB](https://img.shields.io/badge/68034-KB-4A90E2?style=for-the-badge)
+</p>
+
+<p align="center">
+  <i>XAU/USD trading platform with risk/backtest/HYDRA/TUI</i>
+</p>
+
+<p align="center">
+![xauusd](https://img.shields.io/badge/xauusd-2E86AB?style=flat-square) ![trading-platform](https://img.shields.io/badge/trading-platform-2E86AB?style=flat-square) ![hydra](https://img.shields.io/badge/hydra-2E86AB?style=flat-square) ![tui](https://img.shields.io/badge/tui-2E86AB?style=flat-square) ![backtest](https://img.shields.io/badge/backtest-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square) ![jupyter](https://img.shields.io/badge/jupyter-2E86AB?style=flat-square) ![research](https://img.shields.io/badge/research-2E86AB?style=flat-square) ![maintain](https://img.shields.io/badge/maintain-2E86AB?style=flat-square)
+</p>
+
+<p align="center">
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
+</p>
+
+<p align="center">
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
 </p>
 
 ---
@@ -24,13 +34,13 @@ The flagship XAU/USD trading platform featuring risk management, backtesting, HY
 
 ## 🚀 Quick Start
 
-### Installation
+### 🛠️ Installation
 
 ```bash
 pip install -e .
 ```
 
-### Run
+### ▶️ Run
 
 ```bash
 pytest tests/ -v
@@ -38,16 +48,22 @@ pytest tests/ -v
 
 ---
 
-## 🛠️ Architecture
+## ✨ Features
 
-```
-Aphelion-Reasearch/
-├── README.md          # This file
-├── src/               # Core source code
-├── tests/             # Test suite
-├── docs/              # Documentation
-└── config/            # Configuration files
-```
+- ✅ XAU/USD trading platform
+- ✅ Risk management
+- ✅ Backtesting
+- ✅ HYDRA architecture
+- ✅ TUI
+- ✅ No CI — incomplete phases
+
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
+
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
 
 ---
 
@@ -55,10 +71,11 @@ Aphelion-Reasearch/
 
 | Metric | Status |
 |--------|--------|
-| Visibility | Public |
-| Size | 68034 KB |
-| Last Activity | 2026-04-11T04:38:20Z |
-| Languages | Python, Jupyter Notebook |
+| **Visibility** | Public |
+| **Size** | 68034 KB |
+| **Languages** | Python, Jupyter Notebook |
+| **Last Activity** | 2026-04-11T04:38:20Z |
+| **Owner** | MatinDeevv |
 
 ---
 
@@ -79,5 +96,9 @@ All Rights Reserved. Internal use only.
 ---
 
 <p align="center">
-  Built with ⚡ for the MatinDeevv portfolio
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=100&section=footer" width="100%"/>
+</p>
+
+<p align="center">
+  <b>Built with ⚡ for the MatinDeevv portfolio</b>
 </p>
