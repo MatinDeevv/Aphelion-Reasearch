@@ -1,15 +1,15 @@
 <p align="center">
   <a href="https://github.com/MatinDeevv/Aphelion-Reasearch">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Aphelion%20Research%20—%20XAU/USD%20Trading%20Platform&fontSize=55&fontColor=fff&animation=twinkling" width="100%"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Aphelion%20Research%20—%20XAU%2FUSD%20Trading%20Platform&fontSize=60&fontColor=fff&animation=twinkling" width="100%"/>
   </a>
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![68034 KB](https://img.shields.io/badge/68034-KB-4A90E2?style=for-the-badge) ![MatinDeevv Portfolio](https://img.shields.io/badge/MatinDeevv-Portfolio-6366f1?style=for-the-badge)
+  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-68034KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
 </p>
 
 <p align="center">
-  <i>XAU/USD trading platform with risk/backtest/HYDRA/TUI.</i>
+  <i>XAU/USD trading platform with risk/backtest/HYDRA/TUI</i>
 </p>
 
 <p align="center">
@@ -18,41 +18,50 @@
 
 <p align="center">
 ![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
 </p>
-
 
 ---
 
-## Table of Contents
+## 📖 Table of Contents
 
 - [Overview](#overview)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Project Structure](#project-structure)
-- [Project Health](#project-health)
-- [Roadmap](#roadmap)
-- [License](#license)
-
+- [✨ Features](#-features)
+- [🛠️ Tech Stack](#-tech-stack)
+- [🚀 Installation](#-installation)
+- [⚡ Quick Start](#-quick-start)
+- [📁 Project Structure](#-project-structure)
+- [📊 Project Health](#-project-health)
+- [🗺️ Roadmap](#-roadmap)
+- [🤝 Contributing](#-contributing)
+- [📜 License](#-license)
 
 ---
 
 ## 📖 Overview
 
-XAU/USD trading platform with risk/backtest/HYDRA/TUI.
+The flagship XAU/USD trading platform featuring risk management, backtesting, HYDRA architecture, and TUI.
 
-This repository is part of the MatinDeevv GitHub portfolio. It has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
+> This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
 ---
 
 ## ✨ Features
 
-- XAU/USD trading platform
-- Risk management
-- Backtesting
-- HYDRA architecture
-- TUI
+### ✅ XAU/USD platform
+Gold trading focus
+
+### ✅ Risk management
+Position & portfolio risk
+
+### ✅ Backtesting
+Historical strategy testing
+
+### ✅ HYDRA architecture
+Multi-head system design
+
+### ✅ TUI
+Terminal user interface
 
 ---
 
@@ -68,7 +77,7 @@ This repository is part of the MatinDeevv GitHub portfolio. It has been professi
 
 ### Prerequisites
 
-Ensure you have the appropriate runtime installed for your platform.
+Ensure you have the appropriate runtime and build tools installed for your platform.
 
 ### From Source
 
@@ -156,10 +165,10 @@ All Rights Reserved. Internal use only.
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=140&section=footer" width="100%"/>
 </p>
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
 </p>
