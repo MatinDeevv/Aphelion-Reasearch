@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-68034KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/68034%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![xauusd](https://img.shields.io/badge/xauusd-2E86AB?style=flat-square) ![trading-platform](https://img.shields.io/badge/trading-platform-2E86AB?style=flat-square) ![hydra](https://img.shields.io/badge/hydra-2E86AB?style=flat-square) ![tui](https://img.shields.io/badge/tui-2E86AB?style=flat-square) ![backtest](https://img.shields.io/badge/backtest-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/xauusd-2E86AB?style=flat-square" alt="xauusd"> <img src="https://img.shields.io/badge/trading-platform-2E86AB?style=flat-square" alt="trading-platform"> <img src="https://img.shields.io/badge/hydra-2E86AB?style=flat-square" alt="hydra"> <img src="https://img.shields.io/badge/tui-2E86AB?style=flat-square" alt="tui"> <img src="https://img.shields.io/badge/backtest-2E86AB?style=flat-square" alt="backtest"> <img src="https://img.shields.io/badge/python-2E86AB?style=flat-square" alt="python">
 </p>
 
 <p align="center">
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/Jupyter%20Notebook-2E86AB?style=for-the-badge" alt="Jupyter Notebook">
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/Jupyter%20Notebook-2E86AB?style=for-the-badge" alt="Jupyter Notebook">
 </p>
 
 ---
@@ -48,28 +48,34 @@ The flagship XAU/USD trading platform featuring risk management, backtesting, HY
 
 ## ✨ Features
 
-### ✅ XAU/USD platform
-Gold trading focus
 
-### ✅ Risk management
-Position & portfolio risk
+<div class="feature-card">
+  <strong>✅ XAU/USD platform</strong><br>
+  Gold trading focus
+</div>
 
-### ✅ Backtesting
-Historical strategy testing
+<div class="feature-card">
+  <strong>✅ Risk management</strong><br>
+  Position & portfolio risk
+</div>
 
-### ✅ HYDRA architecture
-Multi-head system design
+<div class="feature-card">
+  <strong>✅ Backtesting</strong><br>
+  Historical strategy testing
+</div>
 
-### ✅ TUI
-Terminal user interface
+<div class="feature-card">
+  <strong>✅ HYDRA architecture</strong><br>
+  Multi-head system design
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/Jupyter%20Notebook-2E86AB?style=for-the-badge" alt="Jupyter Notebook">
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/Jupyter%20Notebook-2E86AB?style=for-the-badge" alt="Jupyter Notebook">
 
 ---
 
@@ -170,5 +176,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
